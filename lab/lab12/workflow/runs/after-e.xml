@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="method-workflow-after-e" tests="5"><testcase name="tests" /><testcase name="steps" /><testcase name="sensitive" /><testcase name="invisible"><failure message="Diff содержит признак агента">Diff содержит признак агента</failure></testcase><testcase name="impact" /></testsuite>

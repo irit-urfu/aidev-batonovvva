@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3.12",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "/tmp/lab12-feedback-red/scripts",
+    "-p",
+    "test_scale_template.py",
+    "-v"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:48:07.873133+00:00",
+  "elapsed_seconds": 0.05988275003619492,
+  "exit_code": 1,
+  "output": "test_questions_match_scale_skill_in_order (test_scale_template.ScaleTemplateTests.test_questions_match_scale_skill_in_order) ... FAIL\n\n======================================================================\nFAIL: test_questions_match_scale_skill_in_order (test_scale_template.ScaleTemplateTests.test_questions_match_scale_skill_in_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/lab12-feedback-red/scripts/test_scale_template.py\", line 15, in test_questions_match_scale_skill_in_order\n    self.assertEqual(actual, expected, \"template Q1–Q8 must match the normative questions\")\nAssertionError: Lists differ: [] != [('1', 'Новая цель пользователя, роль или [537 chars]и?')]\n\nSecond list contains 8 additional elements.\nFirst extra element 0:\n('1', 'Новая цель пользователя, роль или самостоятельный сценарий?')\n\n- []\n+ [('1', 'Новая цель пользователя, роль или самостоятельный сценарий?'),\n+  ('2', 'Меняется видимое поведение внутри существующего сценария?'),\n+  ('3', 'Меняются правила: деньги, расчёты, статусы, права или сроки?'),\n+  ('4', 'Меняется внешний контракт: API, события, файлы или интеграции?'),\n+  ('5',\n+   'Новые данные или иное использование существующих, особенно критических?'),\n+  ('6', 'Новый риск: production, необратимость, деньги или доступ?'),\n+  ('7', 'Меняются НФТ: нагрузка, время ответа, доступность или объёмы?'),\n+  ('8', 'Меняются окружение или выкатка: версии, платформа, порядок, миграции?')] : template Q1–Q8 must match the normative questions\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+}

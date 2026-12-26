@@ -1,0 +1,8 @@
+{
+  "command": [
+    "python3.12",
+    "scripts/check_links.py"
+  ],
+  "exit_code": 0,
+  "output": "Markdown-файлов: 95\nЛокальные ссылки: OK\n"
+}

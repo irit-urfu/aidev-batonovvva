@@ -5,7 +5,7 @@
     "evidence": "runs/after-a.json",
     "exit_code": 0,
     "command": "checks/run.py next --stage after-a",
-    "sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+    "sha": "6d55fcd787b621b69a0cad8ae87792035bbe45a4"
   },
   {
     "step": "A",
@@ -13,31 +13,49 @@
     "evidence": "runs/after-a.json",
     "exit_code": 0,
     "command": "checks/run.py next --stage after-a",
-    "sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+    "sha": "6d55fcd787b621b69a0cad8ae87792035bbe45a4"
   },
   {
     "step": "B",
-    "status": "pending"
+    "status": "done",
+    "evidence": "environment.json",
+    "command": "configured_test_database guard + init environment checks",
+    "sha": "6d55fcd"
   },
   {
     "step": "V",
-    "status": "pending"
+    "status": "done",
+    "evidence": "approval.md",
+    "command": "human plan approval before tests",
+    "sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac"
   },
   {
     "step": "G",
-    "status": "pending"
+    "status": "done",
+    "evidence": "evidence.json",
+    "command": "checks/test_runner.py on original commit",
+    "sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac"
   },
   {
     "step": "D",
-    "status": "pending"
+    "status": "done",
+    "evidence": "execution.json",
+    "command": "implementation commits + first-green Chromium run",
+    "sha": "6d55fcd"
   },
   {
     "step": "E",
-    "status": "pending"
+    "status": "done",
+    "evidence": "execution.json",
+    "command": "make check; make test-e2e",
+    "sha": "6d55fcd"
   },
   {
     "step": "J",
-    "status": "pending"
+    "status": "done",
+    "evidence": "review.md",
+    "command": "independent-review",
+    "sha": "6d55fcd787b621b69a0cad8ae87792035bbe45a4"
   },
   {
     "step": "Z",

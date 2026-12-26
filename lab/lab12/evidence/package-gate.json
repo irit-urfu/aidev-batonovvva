@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3.12",
+    "method/checks/run.py",
+    "check",
+    "lab/lab12/workflow",
+    "--stage",
+    "package",
+    "--repo",
+    ".",
+    "--base",
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:54:46.989286+00:00",
+  "elapsed_seconds": 0.5043524159118533,
+  "exit_code": 1,
+  "output": "request: L12-F2: нет итога в package.md\nrequest: L12-F3: нет итога в package.md\ninvisible: Diff содержит признак агента\nЕсть непройденные проверки\n"
+}

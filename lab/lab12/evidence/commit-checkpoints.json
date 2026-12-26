@@ -1,0 +1,80 @@
+{
+  "note": "Late registration on immutable committed worktrees; not falsely claimed to precede implementation",
+  "sample_seconds": 0.399776,
+  "estimate_4_seconds": 1.599104,
+  "stop_threshold_seconds": 3.198208,
+  "runs": [
+    {
+      "sha": "339b720",
+      "command": [
+        "python3.12",
+        "method/checks/run.py",
+        "next",
+        "lab/lab12/workflow",
+        "--stage",
+        "after-a",
+        "--repo",
+        "/tmp/lab12-checkpoint-339b720",
+        "--base",
+        "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+      ],
+      "exit_code": 0,
+      "seconds": 0.3792373330798,
+      "output": "Проверки пройдены\n"
+    },
+    {
+      "sha": "3ff8e91",
+      "command": [
+        "python3.12",
+        "method/checks/run.py",
+        "next",
+        "lab/lab12/workflow",
+        "--stage",
+        "after-a",
+        "--repo",
+        "/tmp/lab12-checkpoint-3ff8e91",
+        "--base",
+        "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+      ],
+      "exit_code": 0,
+      "seconds": 0.3545511669944972,
+      "output": "Проверки пройдены\n"
+    },
+    {
+      "sha": "70d6410",
+      "command": [
+        "python3.12",
+        "method/checks/run.py",
+        "next",
+        "lab/lab12/workflow",
+        "--stage",
+        "after-a",
+        "--repo",
+        "/tmp/lab12-checkpoint-70d6410",
+        "--base",
+        "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+      ],
+      "exit_code": 0,
+      "seconds": 0.33702429104596376,
+      "output": "Проверки пройдены\n"
+    },
+    {
+      "sha": "6d55fcd",
+      "command": [
+        "python3.12",
+        "method/checks/run.py",
+        "next",
+        "lab/lab12/workflow",
+        "--stage",
+        "after-a",
+        "--repo",
+        "/tmp/lab12-checkpoint-6d55fcd",
+        "--base",
+        "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+      ],
+      "exit_code": 0,
+      "seconds": 0.33661058300640434,
+      "output": "Проверки пройдены\n"
+    }
+  ]
+}

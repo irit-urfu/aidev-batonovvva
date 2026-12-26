@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3.12",
+    "method/checks/run.py",
+    "next",
+    "lab/lab12/workflow",
+    "--stage",
+    "after-e",
+    "--repo",
+    ".",
+    "--base",
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:45:33.318359+00:00",
+  "elapsed_seconds": 0.5376514999661595,
+  "exit_code": 1,
+  "output": "invisible: Diff содержит признак агента\nimpact: Файл не назван в карте влияния: lab/lab12/evidence/first-green.json\nЕсть непройденные проверки\n"
+}

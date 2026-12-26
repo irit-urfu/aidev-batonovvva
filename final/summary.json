@@ -1,0 +1,89 @@
+{
+  "source_sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+  "runtime_tested_sha": "6d55fcd787b621b69a0cad8ae87792035bbe45a4",
+  "method_sha": "b1e8e85c71e4cdc05b8097aa3882c33e4cc1fc72",
+  "base_sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+  "source_branch": "lab12",
+  "evidence_branch": "codex/lab12-gate-evidence",
+  "approval": "workflow/exceptions-approval.json",
+  "source_worktree": "<REPOSITORY>",
+  "test_fs_isolation": "accepted historical limitation; not proven",
+  "merge_deploy_performed": false,
+  "verified_at_utc": "2026-12-26T08:13:06.128947+00:00",
+  "overall": "PASS_WITH_APPROVED_SKIP",
+  "stages": {
+    "after-e": {
+      "exit_code": 0,
+      "passed": true,
+      "pass_count": 4,
+      "skip_count": 1,
+      "skipped_checks": [
+        "invisible"
+      ],
+      "approval": {
+        "approved_by": "пользователь проекта",
+        "approved_at": "2026-12-26",
+        "reason": "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются."
+      }
+    },
+    "package": {
+      "exit_code": 0,
+      "passed": true,
+      "pass_count": 9,
+      "skip_count": 1,
+      "skipped_checks": [
+        "invisible"
+      ],
+      "approval": {
+        "approved_by": "пользователь проекта",
+        "approved_at": "2026-12-26",
+        "reason": "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются."
+      }
+    },
+    "merge-gate": {
+      "exit_code": 0,
+      "passed": true,
+      "pass_count": 9,
+      "skip_count": 1,
+      "skipped_checks": [
+        "invisible"
+      ],
+      "approval": {
+        "approved_by": "пользователь проекта",
+        "approved_at": "2026-12-26",
+        "reason": "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются."
+      }
+    }
+  },
+  "all_source_commits_registered": true,
+  "registered_commits": [
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+    "d2cd3db1c04945ce5cb62aa4ed9168f81a220637",
+    "339b720d1ec980602a01d44a28cdee27633f0ef4",
+    "3ff8e917e1c0144e3f28def1db9a5605bf93c456",
+    "70d6410c7c183576c92c2e5e58d18f67f8c0cf4a",
+    "6d55fcd787b621b69a0cad8ae87792035bbe45a4",
+    "2721dcfb6b3557dfa3ecdcbe2011d6c12da549d0",
+    "a748748715c6cf340c712a5e2b60982a09ce5a85",
+    "67fb2677f0e71981e571745e8459b70f5826b104",
+    "7c670599a66ac64ca9a61415f1a3bdaf86bb86a9",
+    "74ac7f41189e24dd1c510c01193264560ae2f784"
+  ],
+  "registration_timing": "Late registration on immutable committed worktrees; not falsely claimed to precede implementation",
+  "source_worktree_clean": true,
+  "source_unchanged_during_gates": true,
+  "runtime_and_acceptance_tests_unchanged_since_tested_green": true,
+  "acceptance_test_sha256": "884e3afc02fc340384f156fcaa7db16692db79d4727d09b92b78a4bd2315f34a",
+  "method_unmodified": true,
+  "secret_scan": "PASS; Gitleaks8.24.2; source history and workflow checked; no sensitive skip",
+  "accepted_historical_limitations": [
+    "Technical isolation of original testing session filesystem not proven; explicitly accepted by user, not converted to proven PASS"
+  ],
+  "unchanged_external_limitations": [
+    "No new external HTTPS, load, or last-two-real-browser-version measurements",
+    "No deployment or deployment rollback; no merge performed"
+  ],
+  "source_report": "https://github.com/irit-urfu/aidev-batonovvva/blob/74ac7f41189e24dd1c510c01193264560ae2f784/lab/lab12/report.md",
+  "evidence_url": "https://github.com/irit-urfu/aidev-batonovvva/tree/codex/lab12-gate-evidence/final",
+  "publication_secret_scan": "PASS after triage of manifest file-hash false positive; no rule disabled"
+}

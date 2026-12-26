@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7e71ab7b40313d3cfcf557cdb04263a484d737e0d568cf02c54a42173c757f35"
+    },
+    {
+      "path": "budget.json",
+      "sha256": "ee0bf6f14e1ca0e3604aab9df017888944175db9a2036ecbdd30885ab444c822"
+    },
+    {
+      "path": "commands/after-e.json",
+      "sha256": "d55a6da7f5f3e639318b2cbd7921e4ac207e46d9c5df9365f9d3510304989983"
+    },
+    {
+      "path": "commands/merge-gate.json",
+      "sha256": "c077312d88007a8037eab49f3df8430af1eb7d3e683aaf9f794e863195f52c59"
+    },
+    {
+      "path": "commands/package.json",
+      "sha256": "fe740579a423503863d6270def258aa808d072377e1168535a48f58b3c6b81b4"
+    },
+    {
+      "path": "commands/publication-secrets.json",
+      "sha256": "c7dea8824ca237140c2252418b2644b6eebb9b924a57cd3728d875f7db13640d"
+    },
+    {
+      "path": "commands/register-67fb2677f0e7.json",
+      "sha256": "86dec99d61b2659b61ae4bf0eb7d0d4ce5513a0c6e19a04b87434e13304275c0"
+    },
+    {
+      "path": "commands/register-7c670599a66a.json",
+      "sha256": "844bc654439d9a33eeb4bd0d95a1b6c9b186b27519fba51d1b7ce13435f8306f"
+    },
+    {
+      "path": "commands/register-a748748715c6.json",
+      "sha256": "49be280b642c42dbc08418ee6e30af9a8bd1fdfc55ee88dc3d2000c73e97e163"
+    },
+    {
+      "path": "commands/registration-sample.json",
+      "sha256": "1c169590c72e7ced2f0e2d190132dee9094fd0bdde8b42c173cda508a7d4d948"
+    },
+    {
+      "path": "commands/source-history-secrets.json",
+      "sha256": "c922ed82230d88043a0c6b317e881c2d6c297b1734920eab63b96a0969cb9407"
+    },
+    {
+      "path": "commands/source-integrity.json",
+      "sha256": "dc294016540ce29e8f96baf3ee95f13576fd8f41279575d749e5f6abba5f4efa"
+    },
+    {
+      "path": "commands/test-manifest.json",
+      "sha256": "128e3ba78e24ee17e96243c8bff5c4cf0694e476e644ee23f378590e0d0981b5"
+    },
+    {
+      "path": "context.json",
+      "sha256": "ee703e9a1dec83ae0d2224d42864102751f024c71a965844b365963dab660e9a"
+    },
+    {
+      "path": "publication-scan-triage.json",
+      "sha256": "374afe96201eb4a1cf6ab39d0ce512dbe6122e21df68110ecd20e56749fc266e"
+    },
+    {
+      "path": "registration/2721dcfb6b3557dfa3ecdcbe2011d6c12da549d0.json",
+      "sha256": "517db1cb6cd6296fc5951104e11c6886d34e9fea4247056c46b371ba5357e6a6"
+    },
+    {
+      "path": "registration/67fb2677f0e71981e571745e8459b70f5826b104.json",
+      "sha256": "517db1cb6cd6296fc5951104e11c6886d34e9fea4247056c46b371ba5357e6a6"
+    },
+    {
+      "path": "registration/7c670599a66ac64ca9a61415f1a3bdaf86bb86a9.json",
+      "sha256": "517db1cb6cd6296fc5951104e11c6886d34e9fea4247056c46b371ba5357e6a6"
+    },
+    {
+      "path": "registration/a748748715c6cf340c712a5e2b60982a09ce5a85.json",
+      "sha256": "517db1cb6cd6296fc5951104e11c6886d34e9fea4247056c46b371ba5357e6a6"
+    },
+    {
+      "path": "stages/after-e.json",
+      "sha256": "d6d4012bf568c9941618ffe292696b72702869b7625cff5733ae577e67ec0ac2"
+    },
+    {
+      "path": "stages/merge-gate.json",
+      "sha256": "4784fe987e7d88bd9159cf776f2c15ed58a85662aa050262d9f650bd9fd64213"
+    },
+    {
+      "path": "stages/merge-gate.xml",
+      "sha256": "ac7df05754397d68c78312c0dce356a69d127752d7d020c99ecc34c2b58b6bd6"
+    },
+    {
+      "path": "stages/package.json",
+      "sha256": "4784fe987e7d88bd9159cf776f2c15ed58a85662aa050262d9f650bd9fd64213"
+    },
+    {
+      "path": "stages/package.xml",
+      "sha256": "ac7df05754397d68c78312c0dce356a69d127752d7d020c99ecc34c2b58b6bd6"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "466fc97fb2aed15842b593df23da3cb74b520b5cffa0d401c3a0d4827a0cae32"
+    },
+    {
+      "path": "workflow/FINAL-GATES.md",
+      "sha256": "2e054d9d871b0258f50ea50330006794f11250980a620c43f0d3f0d38be7caae"
+    },
+    {
+      "path": "workflow/agents-baseline.json",
+      "sha256": "14b1bc36b64153b3bf843e378056c1be03769c3854ec649ace11c22618dcdfa4"
+    },
+    {
+      "path": "workflow/approval.md",
+      "sha256": "b6dc46ba33ce886596c1cc48a1813c910520871a503d208111a61338cfbf01a2"
+    },
+    {
+      "path": "workflow/checks.json",
+      "sha256": "4784fe987e7d88bd9159cf776f2c15ed58a85662aa050262d9f650bd9fd64213"
+    },
+    {
+      "path": "workflow/conflicts.md",
+      "sha256": "c7452fcb3bc7846f223f0169bb67828fb88166c4c7109f9518a4fc889775bdda"
+    },
+    {
+      "path": "workflow/environment.json",
+      "sha256": "07f8cac25ff46fcb2d068c73a48eb4b4f9c72a60302311c86f0bebd53bff159b"
+    },
+    {
+      "path": "workflow/evidence-full.json",
+      "sha256": "94df82e421dbfe7d8d42334d29349d6cac823a55477e911289c3267c84e1af8f"
+    },
+    {
+      "path": "workflow/evidence.json",
+      "sha256": "5304cb98fdf2d171309c3d038ec08b8306443d07d773cb166b10d9134525fdd6"
+    },
+    {
+      "path": "workflow/exceptions-approval.json",
+      "sha256": "9e674badfe51c4b0630c02e38851003896dcf852c8ce72736ad2891fb4dd8041"
+    },
+    {
+      "path": "workflow/exceptions-approval.md",
+      "sha256": "a7ef2df371fc6668078f09a683718eaf9bb32e8df9f98aab36b760b31e333397"
+    },
+    {
+      "path": "workflow/execution.json",
+      "sha256": "e2c4d67bf9c6473de5d162dc2b47ac6672ea825efdb232220018af404c2f091d"
+    },
+    {
+      "path": "workflow/impact.json",
+      "sha256": "c31f1be2f3d9161a32295bae175814199e464fe1479d5ecd8171cc19a1f385bf"
+    },
+    {
+      "path": "workflow/mode.json",
+      "sha256": "d956fa537db1f64babe176ae4eb76c6a61e82588c449c02876d46d0f42f78832"
+    },
+    {
+      "path": "workflow/orchestration.json",
+      "sha256": "a36a82271349436f7f13cfd941bf38030f851458c3b2b2489f839c1ba2ad8646"
+    },
+    {
+      "path": "workflow/package.md",
+      "sha256": "45b9ea719713640eef8d2a35858eb3c4dbd37fb1f5929791bc7ebf5364e48918"
+    },
+    {
+      "path": "workflow/request.txt",
+      "sha256": "b2aecdac575f5a7682f92fa9556f95022ae261e6618e10f76d94a27020d42cd6"
+    },
+    {
+      "path": "workflow/requirements.json",
+      "sha256": "e8330f443fedff0ef13fbe41eaa4da25dee326bf25c24b522e241337369eccee"
+    },
+    {
+      "path": "workflow/review-prompt.md",
+      "sha256": "609d45ce0ea100aa688bc731c1e06d7e492e0ba087bd25998453f60f1bf1df0b"
+    },
+    {
+      "path": "workflow/review.md",
+      "sha256": "4f65785f7f691d63666595a938170a1d54a4ff7e6247b1f34f45384158a9171a"
+    },
+    {
+      "path": "workflow/runs/after-a.json",
+      "sha256": "517db1cb6cd6296fc5951104e11c6886d34e9fea4247056c46b371ba5357e6a6"
+    },
+    {
+      "path": "workflow/runs/after-a.xml",
+      "sha256": "cdf8de3799415c03935115bfafbeecd89df6ce76b7248331660dce4d1b9ce346"
+    },
+    {
+      "path": "workflow/runs/after-e.json",
+      "sha256": "d6d4012bf568c9941618ffe292696b72702869b7625cff5733ae577e67ec0ac2"
+    },
+    {
+      "path": "workflow/runs/after-e.xml",
+      "sha256": "339f72381865528851b7e8b28dfb777f425ae2fbb190e81c1883c063b1c7a0c4"
+    },
+    {
+      "path": "workflow/runs/init.json",
+      "sha256": "ea4a83e266ce706f7fd6b1d0984ff401d99e99e0748079cc13d31abc7d747449"
+    },
+    {
+      "path": "workflow/runs/init.xml",
+      "sha256": "ac4e61d10806d3299000b1a7024b62b3a331b93cfea9bb44f8f4129eefa61221"
+    },
+    {
+      "path": "workflow/runs/package.json",
+      "sha256": "4784fe987e7d88bd9159cf776f2c15ed58a85662aa050262d9f650bd9fd64213"
+    },
+    {
+      "path": "workflow/runs/package.xml",
+      "sha256": "ac7df05754397d68c78312c0dce356a69d127752d7d020c99ecc34c2b58b6bd6"
+    },
+    {
+      "path": "workflow/steps.json",
+      "sha256": "6fbe494e0744d8b3470ca307e719d75794f960f4f9a6b4d5f09064a296ef469d"
+    },
+    {
+      "path": "workflow/storage.json",
+      "sha256": "09142edad4f406b4b03b842934559abd1f7fa531231bf7be2fcc036bfa74827f"
+    },
+    {
+      "path": "workflow/test-manifest.json",
+      "sha256": "84fbb7eb5e1c65fabf6aea418e67c561b7545ca909d806c07d571c5b5d8266a6"
+    },
+    {
+      "path": "workflow/testing-session-prompt.md",
+      "sha256": "07ee63d6cf614526af31fddb48448f3d9e48f4e4fe994902f83c61a6013cfa1b"
+    },
+    {
+      "path": "workflow/testing-session-result.md",
+      "sha256": "f2f5ea4fa5bce32909efd4c7fb7bcad6157ce4b85f3e9e85f43a133a78b70164"
+    },
+    {
+      "path": "workflow/tests/own-events.spec.ts",
+      "sha256": "884e3afc02fc340384f156fcaa7db16692db79d4727d09b92b78a4bd2315f34a"
+    },
+    {
+      "path": "workflow/user-verification.md",
+      "sha256": "0b5748da20eb83b0d5c8327f0ea2ac9d79519f90766229eaf3329e84f6cdfd3c"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="method-workflow-init" tests="6"><testcase name="sensitive" /><testcase name="invisible" /><testcase name="agents" /><testcase name="conflicts" /><testcase name="environment_init" /><testcase name="storage_init" /></testsuite>

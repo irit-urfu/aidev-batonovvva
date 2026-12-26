@@ -1,0 +1,46 @@
+{
+  "task": "workflow",
+  "stage": "after-e",
+  "attempt": 1,
+  "passed": true,
+  "checks": [
+    {
+      "name": "tests",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "steps",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "sensitive",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "invisible",
+      "passed": true,
+      "skipped": true,
+      "errors": []
+    },
+    {
+      "name": "impact",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    }
+  ],
+  "instruments": {
+    "sensitive": "gitleaks"
+  },
+  "approval": {
+    "approved_by": "пользователь проекта",
+    "approved_at": "2026-12-26",
+    "reason": "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются."
+  }
+}

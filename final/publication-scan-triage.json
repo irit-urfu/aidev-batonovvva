@@ -1,0 +1,8 @@
+{
+  "initial_exit_code": 1,
+  "rule": "generic-api-key",
+  "file": "final/artifact-manifest.json",
+  "cause": "A dictionary key containing the word secrets was followed by the SHA256 of its command log. The value was verified as that file hash; it is not a credential.",
+  "hash_matches_file": true,
+  "action": "Represent artifact manifest as separate path/sha256 fields; no scanner rule or allowlist changed."
+}

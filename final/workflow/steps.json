@@ -1,0 +1,74 @@
+[
+  {
+    "step": "0",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "exit_code": 0,
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784"
+  },
+  {
+    "step": "A",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "exit_code": 0,
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784"
+  },
+  {
+    "step": "B",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "V",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "G",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "D",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "E",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "J",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "exit_code": 0
+  },
+  {
+    "step": "Z",
+    "status": "done",
+    "evidence": "runs/package.json",
+    "exit_code": 0,
+    "command": "checks/run.py next --stage package",
+    "sha": "74ac7f41189e24dd1c510c01193264560ae2f784"
+  }
+]

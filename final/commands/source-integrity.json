@@ -1,0 +1,19 @@
+{
+  "command": [
+    "git",
+    "diff",
+    "--exit-code",
+    "6d55fcd",
+    "74ac7f41189e24dd1c510c01193264560ae2f784",
+    "--",
+    "frontend",
+    "backend",
+    "scripts",
+    "Makefile"
+  ],
+  "cwd": "<REPOSITORY>",
+  "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+  "exit_code": 0,
+  "elapsed_seconds": 0.013597332988865674,
+  "output": ""
+}

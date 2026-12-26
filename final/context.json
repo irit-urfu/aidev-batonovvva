@@ -1,0 +1,12 @@
+{
+  "source_sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+  "runtime_tested_sha": "6d55fcd787b621b69a0cad8ae87792035bbe45a4",
+  "method_sha": "b1e8e85c71e4cdc05b8097aa3882c33e4cc1fc72",
+  "base_sha": "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+  "source_branch": "lab12",
+  "evidence_branch": "codex/lab12-gate-evidence",
+  "approval": "workflow/exceptions-approval.json",
+  "source_worktree": "<REPOSITORY>",
+  "test_fs_isolation": "accepted historical limitation; not proven",
+  "merge_deploy_performed": false
+}

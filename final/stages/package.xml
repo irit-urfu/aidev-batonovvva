@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="method-workflow-package" tests="10"><testcase name="request" /><testcase name="work_mode" /><testcase name="impact" /><testcase name="tests" /><testcase name="steps" /><testcase name="sensitive" /><testcase name="invisible"><skipped /></testcase><testcase name="agents" /><testcase name="conflicts" /><testcase name="worktree" /></testsuite>

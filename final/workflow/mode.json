@@ -1,0 +1,15 @@
+{
+  "mode": "open",
+  "work_mode": "пачкой",
+  "mode_quote": "согласую, открывать и захожить в гитхаб если что через safari",
+  "storage_quote": "согласую, открывать и захожить в гитхаб если что через safari",
+  "approved_by": "пользователь проекта",
+  "approved_at": "2026-12-26",
+  "agent_terms": [
+    "Co-authored-by: Codex",
+    "Co-authored-by: Claude"
+  ],
+  "agent_terms_reason": "Открытый учебный режим раскрывает методику в документах; проверяются только непредусмотренные подписи соавторов, обычные слова учебного отчёта разрешены.",
+  "final_gate_exception": "exceptions-approval.json",
+  "final_protocol": "https://github.com/irit-urfu/aidev-batonovvva/blob/codex/lab12-gate-evidence/final/summary.json"
+}

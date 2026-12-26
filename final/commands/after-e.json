@@ -1,0 +1,28 @@
+{
+  "command": [
+    "python3.12",
+    "method/checks/run.py",
+    "next",
+    "../aidev-batonovvva-lab12-gates/final/workflow",
+    "--stage",
+    "after-e",
+    "--repo",
+    ".",
+    "--base",
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+    "--skip-check",
+    "invisible",
+    "--approved-by",
+    "пользователь проекта",
+    "--approved-at",
+    "2026-12-26",
+    "--skip-reason",
+    "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются."
+  ],
+  "cwd": "<REPOSITORY>",
+  "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+  "exit_code": 0,
+  "elapsed_seconds": 0.47646674991119653,
+  "output": "Проверки пройдены\n",
+  "recorded_at_utc": "2026-12-26T08:12:06.917512+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3.12",
+    "method/scripts/check_test_tree.py",
+    "check",
+    "../aidev-batonovvva-lab12-gates/final/workflow/tests",
+    "../aidev-batonovvva-lab12-gates/final/workflow/test-manifest.json"
+  ],
+  "cwd": "<REPOSITORY>",
+  "sha": "74ac7f41189e24dd1c510c01193264560ae2f784",
+  "exit_code": 0,
+  "elapsed_seconds": 0.03489445801824331,
+  "output": "Дерево приёмочных тестов не изменилось\n"
+}

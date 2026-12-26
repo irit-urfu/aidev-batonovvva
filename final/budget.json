@@ -1,0 +1,19 @@
+{
+  "sample_seconds": 0.6524493750184774,
+  "remaining_registrations": [
+    "a748748715c6cf340c712a5e2b60982a09ce5a85",
+    "67fb2677f0e71981e571745e8459b70f5826b104",
+    "7c670599a66ac64ca9a61415f1a3bdaf86bb86a9"
+  ],
+  "final_stages": [
+    "after-e",
+    "package",
+    "merge-gate"
+  ],
+  "estimated_remaining_seconds": 3.9146962501108646,
+  "stop_threshold_remaining_seconds": 7.829392500221729,
+  "tokens_credits_cost": "not exposed; unknown",
+  "available_time": "before 2026-12-27 23:59 Asia/Yekaterinburg; no user-specified session limit",
+  "actual_remaining_series_seconds": 3.6190957500366494,
+  "exceeded_2x": false
+}

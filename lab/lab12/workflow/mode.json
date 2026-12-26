@@ -9,5 +9,7 @@
     "Co-authored-by: Codex",
     "Co-authored-by: Claude"
   ],
-  "agent_terms_reason": "Открытый учебный режим раскрывает методику в документах; проверяются только непредусмотренные подписи соавторов, обычные слова учебного отчёта разрешены."
+  "agent_terms_reason": "Открытый учебный режим раскрывает методику в документах; проверяются только непредусмотренные подписи соавторов, обычные слова учебного отчёта разрешены.",
+  "final_gate_exception": "exceptions-approval.json",
+  "final_protocol": "https://github.com/irit-urfu/aidev-batonovvva/blob/codex/lab12-gate-evidence/final/summary.json"
 }

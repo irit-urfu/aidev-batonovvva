@@ -1,0 +1,14 @@
+{
+  "approved_by": "пользователь проекта",
+  "approved_at": "2026-12-26",
+  "quote": "давай так",
+  "proposal_reference": "exceptions-approval.md",
+  "skip_checks": [
+    "invisible"
+  ],
+  "reason": "Открытый учебный режим согласован; invisible совпадает с собственными agent_terms в mode.json. Пользователь явно разрешил узкий штатный пропуск; остальные проверки не отключаются.",
+  "accepted_limitation": "Историческое отсутствие технической изоляции FS тестовой сессии; не доказанный PASS",
+  "storage": "final/ on codex/lab12-gate-evidence in the same repository",
+  "final_summary": "https://github.com/irit-urfu/aidev-batonovvva/blob/codex/lab12-gate-evidence/final/summary.json",
+  "merge_deploy_authorized": false
+}

@@ -109,6 +109,7 @@
     "lab/lab12/record.py",
     "lab/lab12/report.md",
     "lab/lab12/workflow/",
+    "lab/lab12/workflow/FINAL-GATES.md",
     "lab/lab12/workflow/agents-baseline.json",
     "lab/lab12/workflow/approval.md",
     "lab/lab12/workflow/checks.json",
@@ -116,6 +117,8 @@
     "lab/lab12/workflow/environment.json",
     "lab/lab12/workflow/evidence-full.json",
     "lab/lab12/workflow/evidence.json",
+    "lab/lab12/workflow/exceptions-approval.json",
+    "lab/lab12/workflow/exceptions-approval.md",
     "lab/lab12/workflow/execution.json",
     "lab/lab12/workflow/impact.json",
     "lab/lab12/workflow/mode.json",
@@ -142,5 +145,6 @@
     "tasks/T-017.md"
   ],
   "placement": "open",
-  "approval": "approval.md"
+  "approval": "approval.md",
+  "final_protocol": "https://github.com/irit-urfu/aidev-batonovvva/blob/codex/lab12-gate-evidence/final/summary.json"
 }

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3.12",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "/tmp/lab12-method-feedback/scripts",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:40:43.488301+00:00",
+  "elapsed_seconds": 0.11048949998803437,
+  "exit_code": 0,
+  "output": "test_clean (test_check_eval_leakage.EvalLeakageTest.test_clean) ... ok\ntest_exact_leak (test_check_eval_leakage.EvalLeakageTest.test_exact_leak) ... ok\ntest_extra_signature_without_case (test_check_eval_leakage.EvalLeakageTest.test_extra_signature_without_case) ... ok\ntest_missing_signature_for_case (test_check_eval_leakage.EvalLeakageTest.test_missing_signature_for_case) ... ok\ntest_normalize_punctuation (test_check_eval_leakage.EvalLeakageTest.test_normalize_punctuation) ... ok\ntest_normalized_leak (test_check_eval_leakage.EvalLeakageTest.test_normalized_leak) ... ok\ntest_stale_signature_not_in_input (test_check_eval_leakage.EvalLeakageTest.test_stale_signature_not_in_input) ... ok\ntest_added (test_check_test_tree.TestTreeTest.test_added) ... ok\ntest_cache_is_ignored (test_check_test_tree.TestTreeTest.test_cache_is_ignored) ... ok\ntest_changed (test_check_test_tree.TestTreeTest.test_changed) ... ok\ntest_file_named_like_build_folder_is_guarded (test_check_test_tree.TestTreeTest.test_file_named_like_build_folder_is_guarded) ... ok\ntest_manifest_inside_tree_is_ignored (test_check_test_tree.TestTreeTest.test_manifest_inside_tree_is_ignored) ... ok\ntest_missing_directory (test_check_test_tree.TestTreeTest.test_missing_directory) ... ok\ntest_rebuild_does_not_change_manifest (test_check_test_tree.TestTreeTest.test_rebuild_does_not_change_manifest) ... ok\ntest_removed (test_check_test_tree.TestTreeTest.test_removed) ... ok\ntest_skipped_build_folders_are_named (test_check_test_tree.TestTreeTest.test_skipped_build_folders_are_named) ... ok\ntest_unchanged (test_check_test_tree.TestTreeTest.test_unchanged) ... ok\ntest_questions_match_scale_skill_in_order (test_scale_template.ScaleTemplateTests.test_questions_match_scale_skill_in_order) ... ok\ntest_bad_metadata_is_rejected (test_sync_skills.SyncSkillsTest.test_bad_metadata_is_rejected) ... ok\ntest_changed_description_is_reported (test_sync_skills.SyncSkillsTest.test_changed_description_is_reported) ... ok\ntest_creates_working_stub_in_every_target (test_sync_skills.SyncSkillsTest.test_creates_working_stub_in_every_target) ... ok\ntest_foreign_skill_is_kept (test_sync_skills.SyncSkillsTest.test_foreign_skill_is_kept) ... ok\ntest_foreign_skill_with_same_name_is_not_overwritten (test_sync_skills.SyncSkillsTest.test_foreign_skill_with_same_name_is_not_overwritten) ... ok\ntest_removed_skill_removes_stub (test_sync_skills.SyncSkillsTest.test_removed_skill_removes_stub) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.051s\n\nOK\n"
+}

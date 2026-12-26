@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3.12",
+    "/tmp/aidev-lab12-method-b1e8e85/checks/run.py",
+    "holes",
+    "lab/lab12/workflow"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "elapsed_seconds": 0.04211533407215029,
+  "output": "пользователь проекта:\n- К-1 Согласование требований и процесса — согласовать plan.md, правки защищённых документов и права тестовой сессии\n"
+}

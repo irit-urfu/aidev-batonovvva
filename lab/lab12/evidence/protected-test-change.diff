@@ -1,0 +1,48 @@
+diff --git a/frontend/tests/e2e/own-events.spec.ts b/frontend/tests/e2e/own-events.spec.ts
+index 609ff38..5e26755 100644
+--- a/frontend/tests/e2e/own-events.spec.ts
++++ b/frontend/tests/e2e/own-events.spec.ts
+@@ -1,4 +1,3 @@
+-import { randomUUID } from "node:crypto";
+ import {
+   test,
+   expect,
+@@ -37,7 +36,7 @@ async function actor(browser: Browser, name: string): Promise<Actor> {
+   const response = await context.request.post(`${api}/auth/register`, {
+     headers: { Origin: origin },
+     data: {
+-      email: `${name}-${randomUUID()}@example.com`,
++      email: `${name}-${globalThis.crypto.randomUUID()}@example.com`,
+       password: "Example9!",
+     },
+   });
+diff --git a/lab/lab12/workflow/test-manifest.json b/lab/lab12/workflow/test-manifest.json
+index de8e2a5..dafd71f 100644
+--- a/lab/lab12/workflow/test-manifest.json
++++ b/lab/lab12/workflow/test-manifest.json
+@@ -1,6 +1,6 @@
+ {
+   "files": {
+-    "own-events.spec.ts": "eaa010589424f0aa90ae10eed1f3ccab0efd5762940c9895e9edcd254e6854a2"
++    "own-events.spec.ts": "884e3afc02fc340384f156fcaa7db16692db79d4727d09b92b78a4bd2315f34a"
+   },
+   "version": 1
+ }
+diff --git a/lab/lab12/workflow/tests/own-events.spec.ts b/lab/lab12/workflow/tests/own-events.spec.ts
+index 609ff38..5e26755 100644
+--- a/lab/lab12/workflow/tests/own-events.spec.ts
++++ b/lab/lab12/workflow/tests/own-events.spec.ts
+@@ -1,4 +1,3 @@
+-import { randomUUID } from "node:crypto";
+ import {
+   test,
+   expect,
+@@ -37,7 +36,7 @@ async function actor(browser: Browser, name: string): Promise<Actor> {
+   const response = await context.request.post(`${api}/auth/register`, {
+     headers: { Origin: origin },
+     data: {
+-      email: `${name}-${randomUUID()}@example.com`,
++      email: `${name}-${globalThis.crypto.randomUUID()}@example.com`,
+       password: "Example9!",
+     },
+   });

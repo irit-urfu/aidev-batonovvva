@@ -1,0 +1,150 @@
+{
+  "recorded_window_start_utc": "2026-12-26T07:37:15.553514+00:00",
+  "recorded_window_end_utc": "2026-12-26T08:00:06.845468+00:00",
+  "sum_command_seconds_not_wall_time": 303.6502623751294,
+  "commands": [
+    {
+      "file": "history-secrets.json",
+      "seconds": 0.5872098329709843,
+      "started_at_utc": "2026-12-26T07:40:42.850601+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "after-a.json",
+      "seconds": 0.41166616696864367,
+      "started_at_utc": "2026-12-26T07:37:38.699372+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "first-green.json",
+      "seconds": 6.281133917043917,
+      "started_at_utc": "2026-12-26T07:42:04.164781+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "feedback-red.json",
+      "seconds": 0.05988275003619492,
+      "started_at_utc": "2026-12-26T07:48:07.873133+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "full-e2e.json",
+      "seconds": 60.37882279208861,
+      "started_at_utc": "2026-12-26T07:44:53.257124+00:00",
+      "exit_code": 2
+    },
+    {
+      "file": "history-secrets-triaged.json",
+      "seconds": 0.591627125046216,
+      "started_at_utc": "2026-12-26T07:41:23.557159+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "red.json",
+      "seconds": 9.9105281670345,
+      "started_at_utc": "2026-12-26T07:37:39.154165+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "scale-check.json",
+      "seconds": 0.03872358298394829,
+      "started_at_utc": null,
+      "exit_code": 1
+    },
+    {
+      "file": "after-e-corrected.json",
+      "seconds": 0.38723612495232373,
+      "started_at_utc": "2026-12-26T07:46:30.651625+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "red-checkpoint.json",
+      "seconds": 0.3997759580379352,
+      "started_at_utc": "2026-12-26T07:44:53.903122+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "full-check-corrected.json",
+      "seconds": 18.44553825003095,
+      "started_at_utc": "2026-12-26T07:44:18.193362+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "final-check.json",
+      "seconds": 18.35843662498519,
+      "started_at_utc": "2026-12-26T07:48:07.014299+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "after-e.json",
+      "seconds": 0.5376514999661595,
+      "started_at_utc": "2026-12-26T07:45:33.318359+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "secret-scan.json",
+      "seconds": 10.579729040968232,
+      "started_at_utc": null,
+      "exit_code": 1
+    },
+    {
+      "file": "final-e2e.json",
+      "seconds": 50.310766082955524,
+      "started_at_utc": "2026-12-26T07:48:25.405227+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "feedback-scripts.json",
+      "seconds": 0.11048949998803437,
+      "started_at_utc": "2026-12-26T07:40:43.488301+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "scale-check-corrected.json",
+      "seconds": 0.04155987501144409,
+      "started_at_utc": null,
+      "exit_code": 0
+    },
+    {
+      "file": "full-check.json",
+      "seconds": 15.843034958001226,
+      "started_at_utc": "2026-12-26T07:42:36.232095+00:00",
+      "exit_code": 2
+    },
+    {
+      "file": "init.json",
+      "seconds": 4.449232582934201,
+      "started_at_utc": "2026-12-26T07:37:15.553514+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "red-full.json",
+      "seconds": 65.69773333298508,
+      "started_at_utc": "2026-12-26T07:38:16.928800+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "red-final.json",
+      "seconds": 36.83881820901297,
+      "started_at_utc": "2026-12-26T07:40:41.715421+00:00",
+      "exit_code": 1
+    },
+    {
+      "file": "webkit-keyboard.json",
+      "seconds": 3.348550667054951,
+      "started_at_utc": "2026-12-26T07:47:05.650491+00:00",
+      "exit_code": 0
+    },
+    {
+      "file": "holes.json",
+      "seconds": 0.04211533407215029,
+      "started_at_utc": null,
+      "exit_code": 0
+    }
+  ],
+  "human_time": "not measured",
+  "reviewer_time": "not metered separately",
+  "tokens_credits_cost_remaining_budget": "not exposed by available tools; unknown",
+  "full_homework_wall_time": "not measured from first reading; recorded window excludes earlier reading and approval wait",
+  "note": "Final documentation/publication included in recorded window; command sum covers only explicitly timed commands."
+}

@@ -1,0 +1,29 @@
+{
+  "fileKey": "J2jkZo0siKrEA4ei5OviDC",
+  "page": "Экраны",
+  "frames": [
+    {
+      "id": "125:294",
+      "state": "all, unchecked",
+      "content_height": 741
+    },
+    {
+      "id": "125:339",
+      "state": "Anna, own, checked",
+      "content_height": 741
+    },
+    {
+      "id": "125:388",
+      "state": "Boris, own, empty",
+      "content_height": 514
+    }
+  ],
+  "frame_size": [
+    1280,
+    800
+  ],
+  "screenshots": "figma_capture_screenshot displayed each state inline before implementation",
+  "visual_review": "No overlap, no clipped text; dates/titles/participants match design.md. Existing 27 screens preserved.",
+  "geometry_check": "content y40+height<=800; no intersecting consecutive children",
+  "deviation": "One screenshot accidentally captured content 125:340; repeated full frame 125:339. Checked icon initially dark; changed to surface/white style and rechecked."
+}

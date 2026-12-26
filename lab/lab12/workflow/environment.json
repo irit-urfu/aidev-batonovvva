@@ -1,0 +1,25 @@
+{
+  "guard_command": "backend/.venv/bin/python -c \"import sys; sys.path.insert(0,'backend'); from app.db import configured_test_database; from sqlalchemy.engine import make_url; u=make_url(configured_test_database()); assert u.host in ('127.0.0.1','localhost') and u.database.endswith('_test'); print('isolated local test database guard: OK')\"",
+  "cleanup": "execute-only runner removes its own temporary worktree; existing shared test database retained",
+  "commands": [
+    {
+      "name": "setup-locked-environment-check",
+      "command": "backend/.venv/bin/python -m pip check"
+    },
+    {
+      "name": "test-collection",
+      "command": "cd backend && .venv/bin/python -m pytest --collect-only -q"
+    },
+    {
+      "name": "cleanup-inspection",
+      "command": "git worktree prune --dry-run"
+    }
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "node": "24.13.1",
+    "npm": "11.8.0",
+    "gitleaks": "8.24.2",
+    "method": "b1e8e85c71e4cdc05b8097aa3882c33e4cc1fc72"
+  }
+}

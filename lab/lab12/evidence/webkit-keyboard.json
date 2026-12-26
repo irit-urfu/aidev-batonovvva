@@ -1,0 +1,12 @@
+{
+  "command": [
+    "sh",
+    "-c",
+    "cd frontend && npm run build && cd .. && backend/.venv/bin/python scripts/e2e.py own-events.spec.ts --project=webkit --grep accessibility"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:47:05.650491+00:00",
+  "elapsed_seconds": 3.348550667054951,
+  "exit_code": 0,
+  "output": "\n> travelmate-frontend@0.1.0 build\n> vite build\n\nvite v8.4.1 building client environment for production...\ntransforming...\n✓ 27 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.39 kB │ gzip:  0.26 kB\ndist/assets/index-DXUoOITs.css    3.59 kB │ gzip:  1.16 kB\ndist/assets/index-BmvSMgvS.js   237.57 kB │ gzip: 73.70 kB\n\n✓ built in 79ms\n\nRunning 1 test using 1 worker\n\n(node:63165) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n  ✓  1 [webkit] › tests/e2e/own-events.spec.ts:399:1 › L12-F1/F2 accessibility: keyboard, visible focus, 44px target and 360px viewport (1.1s)\n\n  1 passed (1.6s)\n"
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python3.12",
+    "method/checks/run.py",
+    "check",
+    "lab/lab12/workflow",
+    "--stage",
+    "package",
+    "--repo",
+    ".",
+    "--base",
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+    "--attempt",
+    "2"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:55:07.767565+00:00",
+  "elapsed_seconds": 0.43569558300077915,
+  "exit_code": 1,
+  "output": "invisible: Diff содержит признак агента\nЕсть непройденные проверки\n"
+}

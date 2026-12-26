@@ -30,6 +30,7 @@ export function TripDetail({
   const [busy, setBusy] = useState(false);
   const pending = useRef(false);
   const [version, setVersion] = useState(0);
+  const [ownOnly, setOwnOnly] = useState(false);
   function fail(e: unknown) {
     setError(
       e instanceof RequestError
@@ -115,6 +116,9 @@ export function TripDetail({
         }}
       />
     );
+  const visibleEvents = ownOnly
+    ? data.events.filter((event) => event.owner_id === user.id)
+    : data.events;
   return (
     <section>
       <div className="trip-card">
@@ -170,8 +174,17 @@ export function TripDetail({
           Добавить мероприятие
         </button>
       </div>
-      {data.events.length ? (
-        data.events.map((e) => (
+      <label className="route-filter">
+        <input
+          type="checkbox"
+          tabIndex={0}
+          checked={ownOnly}
+          onChange={(event) => setOwnOnly(event.target.checked)}
+        />
+        <span>Только мои мероприятия</span>
+      </label>
+      {visibleEvents.length ? (
+        visibleEvents.map((e) => (
           <article key={e.id} className="trip-card route-event">
             <h3>{e.title}</h3>
             <p className="date-badge">
@@ -203,6 +216,8 @@ export function TripDetail({
             )}
           </article>
         ))
+      ) : ownOnly ? (
+        <p role="status">У вас пока нет мероприятий в этой поездке</p>
       ) : (
         <p>В маршруте пока пусто — добавьте первое мероприятие</p>
       )}

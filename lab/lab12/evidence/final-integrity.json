@@ -1,0 +1,12 @@
+{
+  "command": [
+    "sh",
+    "-c",
+    "python3.12 method/scripts/check_test_tree.py check lab/lab12/workflow/tests lab/lab12/workflow/test-manifest.json && cmp frontend/tests/e2e/own-events.spec.ts lab/lab12/workflow/tests/own-events.spec.ts && git diff --exit-code 6d55fcd -- frontend backend scripts Makefile && git diff --check"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T08:00:06.910202+00:00",
+  "elapsed_seconds": 0.10261204198468477,
+  "exit_code": 0,
+  "output": "Дерево приёмочных тестов не изменилось\n"
+}

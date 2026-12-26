@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Exact public Figma file identifier supplied in AGENTS.md; not a credential"
+regexTarget = "secret"
+regexes = [
+  '''^J2jkZo0siKrEA4ei5OviDC$'''
+]

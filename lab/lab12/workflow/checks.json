@@ -1,0 +1,73 @@
+{
+  "task": "workflow",
+  "stage": "package",
+  "attempt": 2,
+  "passed": false,
+  "checks": [
+    {
+      "name": "request",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "work_mode",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "impact",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "tests",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "steps",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "sensitive",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "invisible",
+      "passed": false,
+      "skipped": false,
+      "errors": [
+        "Diff содержит признак агента"
+      ]
+    },
+    {
+      "name": "agents",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "conflicts",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "worktree",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    }
+  ],
+  "instruments": {
+    "sensitive": "gitleaks"
+  }
+}

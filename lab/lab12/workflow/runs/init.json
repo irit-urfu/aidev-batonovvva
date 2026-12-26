@@ -1,0 +1,47 @@
+{
+  "task": "workflow",
+  "stage": "init",
+  "attempt": 1,
+  "passed": true,
+  "checks": [
+    {
+      "name": "sensitive",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "invisible",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "agents",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "conflicts",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "environment_init",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    },
+    {
+      "name": "storage_init",
+      "passed": true,
+      "skipped": false,
+      "errors": []
+    }
+  ],
+  "instruments": {
+    "sensitive": "gitleaks"
+  }
+}

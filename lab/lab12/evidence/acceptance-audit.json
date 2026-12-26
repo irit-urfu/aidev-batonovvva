@@ -1,0 +1,45 @@
+{
+  "head": "67fb2677f0e71981e571745e8459b70f5826b104",
+  "method_sha": "b1e8e85c71e4cdc05b8097aa3882c33e4cc1fc72",
+  "red_precedes_implementation": true,
+  "runtime_tests_unchanged_since_green": true,
+  "runtime_files_in_red": "",
+  "precode_documents": "docs/architecture.md\ndocs/design.md\ndocs/product.md\ndocs/spec.md\ndocs/tasks.md\ndocs/testing.md\ntasks/T-017.md",
+  "postred_test_diff": "diff --git a/frontend/tests/e2e/own-events.spec.ts b/frontend/tests/e2e/own-events.spec.ts\nindex 609ff38..5e26755 100644\n--- a/frontend/tests/e2e/own-events.spec.ts\n+++ b/frontend/tests/e2e/own-events.spec.ts\n@@ -1,4 +1,3 @@\n-import { randomUUID } from \"node:crypto\";\n import {\n   test,\n   expect,\n@@ -37,7 +36,7 @@ async function actor(browser: Browser, name: string): Promise<Actor> {\n   const response = await context.request.post(`${api}/auth/register`, {\n     headers: { Origin: origin },\n     data: {\n-      email: `${name}-${randomUUID()}@example.com`,\n+      email: `${name}-${globalThis.crypto.randomUUID()}@example.com`,\n       password: \"Example9!\",\n     },\n   });",
+  "impact_answers": 8,
+  "final_logs": {
+    "final-check": {
+      "exit_code": 0,
+      "expected_summary_present": true
+    },
+    "final-e2e": {
+      "exit_code": 0,
+      "expected_summary_present": true
+    }
+  },
+  "prs": [
+    {
+      "number": 35,
+      "state": "open",
+      "title": "ДЗ 12: фильтр собственных мероприятий",
+      "html_url": "https://github.com/irit-urfu/aidev-batonovvva/pull/35",
+      "created_at": "2026-12-26T07:57:42Z"
+    },
+    {
+      "number": 23,
+      "state": "open",
+      "title": "Синхронизировать шаблон масштаба с восемью вопросами scale",
+      "html_url": "https://github.com/Den-box/agent-development-method/pull/23",
+      "created_at": "2026-12-26T07:45:17Z"
+    }
+  ],
+  "manifest_and_copies_match": true,
+  "current_orchestration_findings": [
+    "Коммит мимо оркестратора: 67fb2677f0e71981e571745e8459b70f5826b104",
+    "Коммит мимо оркестратора: a748748715c6cf340c712a5e2b60982a09ce5a85",
+    "Коммит мимо оркестратора: 2721dcfb6b3557dfa3ecdcbe2011d6c12da549d0",
+    "Неучтённое изменение рабочей копии: lab/lab12/evidence/acceptance-audit.json"
+  ],
+  "current_impact_findings": [],
+  "audit_generated_file_note": "The untracked acceptance-audit.json entry was created by this audit itself and has now been added to impact.files; it was not a pre-existing runtime defect."
+}

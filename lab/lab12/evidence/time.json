@@ -1,6 +1,6 @@
 {
   "recorded_window_start_utc": "2026-12-26T07:37:15.553514+00:00",
-  "recorded_window_end_utc": "2026-12-26T07:53:09.452901+00:00",
+  "recorded_window_end_utc": "2026-12-26T08:00:06.845468+00:00",
   "sum_command_seconds_not_wall_time": 303.6502623751294,
   "commands": [
     {
@@ -145,5 +145,6 @@
   "human_time": "not measured",
   "reviewer_time": "not metered separately",
   "tokens_credits_cost_remaining_budget": "not exposed by available tools; unknown",
-  "full_homework_wall_time": "not measured from first reading; recorded window excludes earlier reading and approval wait"
+  "full_homework_wall_time": "not measured from first reading; recorded window excludes earlier reading and approval wait",
+  "note": "Final documentation/publication included in recorded window; command sum covers only explicitly timed commands."
 }

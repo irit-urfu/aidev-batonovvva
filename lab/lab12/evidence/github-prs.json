@@ -1,0 +1,16 @@
+[
+  {
+    "number": 23,
+    "state": "open",
+    "title": "Синхронизировать шаблон масштаба с восемью вопросами scale",
+    "html_url": "https://github.com/Den-box/agent-development-method/pull/23",
+    "created_at": "2026-12-26T07:45:17Z"
+  },
+  {
+    "number": 35,
+    "state": "open",
+    "title": "ДЗ 12: фильтр собственных мероприятий",
+    "html_url": "https://github.com/irit-urfu/aidev-batonovvva/pull/35",
+    "created_at": "2026-12-26T07:57:42Z"
+  }
+]

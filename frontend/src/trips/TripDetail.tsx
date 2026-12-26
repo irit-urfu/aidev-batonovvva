@@ -177,6 +177,7 @@ export function TripDetail({
       <label className="route-filter">
         <input
           type="checkbox"
+          tabIndex={0}
           checked={ownOnly}
           onChange={(event) => setOwnOnly(event.target.checked)}
         />

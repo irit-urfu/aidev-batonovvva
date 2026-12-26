@@ -1,0 +1,22 @@
+{
+  "findings": [
+    {
+      "RuleID": "generic-api-key",
+      "File": "lab/lab10/evidence/t015-figma-validation.json",
+      "StartLine": 3,
+      "Commit": "f3895f7abbf7a04b39008b563f68ead6590393c6"
+    },
+    {
+      "RuleID": "generic-api-key",
+      "File": "lab/lab10/evidence/t015-figma-validation.json",
+      "StartLine": 174,
+      "Commit": "f3895f7abbf7a04b39008b563f68ead6590393c6"
+    }
+  ],
+  "verification": [
+    true,
+    true
+  ],
+  "classification": "Exact public Figma file identifier already supplied in AGENTS.md; not an authentication credential",
+  "action": "Allow only this exact value. All default rules remain active."
+}

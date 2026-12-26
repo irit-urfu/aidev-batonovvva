@@ -1,0 +1,9 @@
+{
+  "sample": "red.json",
+  "sample_seconds": 9.9105281670345,
+  "planned_cases": 6,
+  "estimated_seconds": 59.463169002206996,
+  "stop_and_investigate_above_seconds": 118.92633800441399,
+  "available_wall_time": "before 2026-12-27 23:59 Asia/Yekaterinburg; no user-specified session limit",
+  "tokens_and_credits": "not exposed by available tools; unknown"
+}

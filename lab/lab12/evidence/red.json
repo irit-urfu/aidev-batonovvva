@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python3.12",
+    "method/checks/test_runner.py",
+    "--repo",
+    ".",
+    "--base",
+    "76fcf375b6848b9ab672254bbb33eb178dc431ac",
+    "--tests",
+    "lab/lab12/workflow/tests",
+    "--command",
+    "ln -s \"$LAB12_PROJECT/backend/.venv\" backend/.venv && ln -s \"$LAB12_PROJECT/frontend/node_modules\" frontend/node_modules && cp acceptance_tests/own-events.spec.ts frontend/tests/e2e/own-events.spec.ts && cd frontend && npm run build && cd .. && backend/.venv/bin/python scripts/e2e.py own-events.spec.ts --project=chromium --max-failures=1",
+    "--out",
+    "lab/lab12/workflow/evidence.json"
+  ],
+  "cwd": ".",
+  "started_at_utc": "2026-12-26T07:37:39.154165+00:00",
+  "elapsed_seconds": 9.9105281670345,
+  "exit_code": 1,
+  "output": "exit=1; sha=76fcf375b6848b9ab672254bbb33eb178dc431ac; \n> travelmate-frontend@0.1.0 build\n> vite build\n\nvite v8.4.1 building client environment for production...\ntransforming...\n✓ 27 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.39 kB │ gzip:  0.27 kB\ndist/assets/index-RKQg8_SO.css    3.25 kB │ gzip:  1.09 kB\ndist/assets/index-4RMECZJq.js   237.13 kB │ gzip: 73.58 kB\n\n✓ built in 150ms\n\nRunning 6 tests using 1 worker\n\n  ✘  1 [chromium] › tests/e2e/own-events.spec.ts:156:3 › L12-F1/F2/F3: organizer — all → own → all preserves API order and data without requests (5.4s)\nTesting stopped early after 1 maximum allowed failures.\n\n\n  1) [chromium] › tests/e2e/own-events.spec.ts:156:3 › L12-F1/F2/F3: organizer — all → own → all preserves API order and data without requests \n\n    Error: expect(locator).not.toBeChecked() failed\n\n    Locator: getByRole('checkbox', { name: 'Только мои мероприятия', exact: true })\n    Expected: not checked\n    Timeout: 5000ms\n    Error: element(s) not found\n\n    Call log:\n      - Expect \"not toBeChecked\" getByRole('checkbox', { name: 'Только мои мероприятия', exact: true }) with timeout 5000ms\n      - waiting for getByRole('checkbox', { name: 'Только мои мероприятия', exact: true })\n\n\n      172 |       ]);\n      173 |       const page = await openTrip(current);\n    > 174 |       await expect(filter(page)).not.toBeChecked();\n          |                                      ^\n      175 |       await titles(\n      176 |         page,\n      177 |         before.map((event) => event.title),\n        at /private<скрыто>/frontend/tests/e2e/own-events.spec.ts:174:38\n\n    Error Context: test-results/own-events-L12-F1-F2-F3-or-2619b-r-and-data-without-requests-chromium/error-context.md\n\n  1 failed\n    [chromium] › tests/e2e/own-events.spec.ts:156:3 › L12-F1/F2/F3: organizer — all → own → all preserves API order and data without requests \n  5 did not run\n  1 error was not a part of any test, see above for details\n(node:61417) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\nTraceback (most recent call last):\n  File \"/private<скрыто>/scripts/e2e.py\", line 15, in <module>\n    subprocess.run(\n  File \"/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['npx', 'playwright', 'test', 'own-events.spec.ts', '--project=chromium', '--max-failures=1']' returned non-zero exit status 1.\n\n"
+}

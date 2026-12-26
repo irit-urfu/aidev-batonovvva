@@ -1,4 +1,3 @@
-import { randomUUID } from "node:crypto";
 import {
   test,
   expect,
@@ -37,7 +36,7 @@ async function actor(browser: Browser, name: string): Promise<Actor> {
   const response = await context.request.post(`${api}/auth/register`, {
     headers: { Origin: origin },
     data: {
-      email: `${name}-${randomUUID()}@example.com`,
+      email: `${name}-${globalThis.crypto.randomUUID()}@example.com`,
       password: "Example9!",
     },
   });
